@@ -5,7 +5,7 @@
 using namespace std;
 
 int main() {
-    ofstream archivo("agenta.txt", ios :: out);
+    ofstream archivo("agenta.txt", ios :: app);
     string nombre;
 
     if (!archivo.is_open()){
